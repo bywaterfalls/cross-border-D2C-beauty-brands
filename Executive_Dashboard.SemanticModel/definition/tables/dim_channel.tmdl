@@ -1,0 +1,46 @@
+table dim_channel
+	lineageTag: 3e9121e0-347f-5acb-aa9b-65b0ae7d07eb
+
+	column channel_key
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 8d39e5a8-1e1d-52be-a049-cbbc0f5bbd98
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column website_clean
+		dataType: string
+		lineageTag: 16becce6-fd3a-56a6-a8d8-458abda84cb1
+		summarizeBy: none
+		sourceColumn: website_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column country_clean
+		dataType: string
+		lineageTag: 7a5be707-f811-5544-929a-eeb3d30a3ec5
+		summarizeBy: none
+		sourceColumn: country_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column market_tier
+		dataType: string
+		lineageTag: 79f19c70-565b-565d-8132-bde22121e5e4
+		summarizeBy: none
+		sourceColumn: market_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_channel = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "/dim_channel.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"channel_key", Int64.Type}, {"website_clean", type text}, {"country_clean", type text}, {"market_tier", type text}})
+			in
+				#"Changed Type"

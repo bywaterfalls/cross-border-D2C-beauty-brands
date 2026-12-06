@@ -1,0 +1,307 @@
+table fact_catalog_audit
+	lineageTag: f817658a-c52d-54eb-a5bd-d29ac5e30073
+
+	/// Total estimated monthly financial bleed (USD/month) across all four D2C pillars.
+	measure m_total_monthly_bleed_usd = SUM(fact_catalog_audit[total_bleed_mo])
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: e2b77af0-f330-5b07-9806-231d3a255cc6
+
+	/// Annualized Cost of Inaction run-rate (USD/year).
+	measure m_annualized_bleed_usd = [m_total_monthly_bleed_usd] * 12
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 55e9f554-765f-56bd-a876-3f540a57ace1
+
+	/// Estimated inventory capital tied up in zero-velocity and phantom duplicate SKUs.
+	measure m_trapped_working_capital_usd = SUM(fact_catalog_audit[trapped_working_capital_usd])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 8f6239ac-6e52-502b-a674-8a961d5cd232
+
+	/// Average monthly financial bleed per active catalog SKU.
+	measure m_bleed_per_sku_usd = DIVIDE(SUM(fact_catalog_audit[total_bleed_mo]), COUNTROWS(fact_catalog_audit), 0)
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 6ec60e45-ba37-52a1-bb14-0c493c1798d8
+
+	/// Average cleaned customer star rating across filtered catalog SKUs.
+	measure m_avg_sku_rating = AVERAGE(fact_catalog_audit[rating_clean])
+		formatString: 0.00
+		lineageTag: 9928a33e-672b-577b-af3e-80a9caf81bf7
+
+	/// Monthly DIM-weight & hazmat/liquid breakage bleed.
+	measure m_logistics_bleed_mo = SUM(fact_catalog_audit[bleed_logistics_mo])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 7abad5ec-52a4-5439-ad13-ffbe1cd513f8
+
+	/// Monthly return-magnet churn & mojibake SEO discoverability drag.
+	measure m_ltv_erosion_bleed_mo = SUM(fact_catalog_audit[bleed_ltv_erosion_mo])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 0a34cda0-6096-5d91-bb3e-22155545bfb0
+
+	/// Monthly pricing feed corruption, Buy-Box block, and cross-channel erosion bleed.
+	measure m_margin_compression_bleed_mo = SUM(fact_catalog_audit[bleed_margin_comp_mo])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 3da91103-6358-5b45-bc66-71ffa7b847a3
+
+	/// Monthly carrying cost & obsolescence bleed on stagnant SKUs.
+	measure m_trapped_cash_bleed_mo = SUM(fact_catalog_audit[bleed_trapped_cash_mo])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: ede350dd-6306-52c1-b488-887e2d3988b7
+
+	column sku_id
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 9810442c-3d51-5ef3-8ecb-7fdba9ea2a88
+		summarizeBy: none
+		sourceColumn: sku_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 06283d49-ddac-58a6-a0e9-ae9b571f6e19
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_key
+		dataType: int64
+		formatString: 0
+		lineageTag: e0bbb7b6-5757-52e2-94b7-e6412115e20d
+		summarizeBy: none
+		sourceColumn: category_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand_key
+		dataType: int64
+		formatString: 0
+		lineageTag: ccffa7d2-e297-5ccf-bb3c-c12531d6efc9
+		summarizeBy: none
+		sourceColumn: brand_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column form_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 97c967c9-af88-5c2e-b8f5-3d03696bf752
+		summarizeBy: none
+		sourceColumn: form_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_name_clean
+		dataType: string
+		lineageTag: 45148c8f-712b-5e65-b47f-8631c5bed818
+		summarizeBy: none
+		sourceColumn: product_name_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column size_tier
+		dataType: string
+		lineageTag: d3f78385-ce71-5f79-b19c-6ccc62c8d4d6
+		summarizeBy: none
+		sourceColumn: size_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_usd_clean
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: e736593f-4b0c-568b-be4c-8e6552115cd9
+		summarizeBy: none
+		sourceColumn: price_usd_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_inr_clean
+		dataType: double
+		lineageTag: 7fb3ed8c-9b21-5a50-a621-269ff2a4e7d4
+		summarizeBy: none
+		sourceColumn: price_inr_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_per_unit_usd
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 0b0e6c74-9686-5fe9-8233-3754e563c5aa
+		summarizeBy: none
+		sourceColumn: price_per_unit_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column size_std_clean
+		dataType: double
+		lineageTag: 45d7db37-d378-56d7-a893-f515591661c9
+		summarizeBy: none
+		sourceColumn: size_std_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column rating_clean
+		dataType: double
+		formatString: 0.00
+		lineageTag: 4addcb73-a05f-5d27-9026-99e6f198c43f
+		summarizeBy: none
+		sourceColumn: rating_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column reviews_clean
+		dataType: double
+		lineageTag: 4f6cc438-e284-5aa8-ba41-c1d99dd72a0d
+		summarizeBy: none
+		sourceColumn: reviews_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column cross_channel_count
+		dataType: int64
+		formatString: 0
+		lineageTag: ee9d86cc-aaef-570f-8459-3556b9631793
+		summarizeBy: none
+		sourceColumn: cross_channel_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column cross_channel_spread_usd
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: f44e4512-12cc-5e4b-aa9f-d0fabd7b366a
+		summarizeBy: none
+		sourceColumn: cross_channel_spread_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column cross_channel_spread_pct
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 9e0244cc-9b89-599c-acfc-95ae808e89e8
+		summarizeBy: none
+		sourceColumn: cross_channel_spread_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_zero_or_missing_reviews
+		dataType: boolean
+		lineageTag: 34c653b8-5af1-5ebd-b6a5-f39c54b20846
+		summarizeBy: none
+		sourceColumn: is_zero_or_missing_reviews
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_url_mismatch
+		dataType: boolean
+		lineageTag: b2a12607-7d77-5ca9-8ed2-fc175a6ae809
+		summarizeBy: none
+		sourceColumn: channel_url_mismatch
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_corrupted_flag
+		dataType: boolean
+		lineageTag: 70d81647-3b89-5a7d-bab9-1597141389ab
+		summarizeBy: none
+		sourceColumn: price_corrupted_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column has_encoding_corruption
+		dataType: boolean
+		lineageTag: cb4f3b3b-6f86-5cfe-aa0b-1d579b4f6d30
+		summarizeBy: none
+		sourceColumn: has_encoding_corruption
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_hazmat_aerosol
+		dataType: boolean
+		lineageTag: ccdc49d9-31cf-58f1-88a1-9606fb7e8317
+		summarizeBy: none
+		sourceColumn: is_hazmat_aerosol
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_liquid_fragile
+		dataType: boolean
+		lineageTag: 283d9931-cee0-54b4-8d38-ba5fc7875a2b
+		summarizeBy: none
+		sourceColumn: is_liquid_fragile
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_toxic_return_sku
+		dataType: boolean
+		lineageTag: 95988279-2f9d-50cf-8700-9ad5f9042a9f
+		summarizeBy: none
+		sourceColumn: is_toxic_return_sku
+
+		annotation SummarizationSetBy = Automatic
+
+	column trapped_working_capital_usd
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: f3167d39-4e9e-5c72-b372-5f7cc9c4aa81
+		summarizeBy: none
+		sourceColumn: trapped_working_capital_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column bleed_trapped_cash_mo
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 8e178b2f-c70b-5597-b516-8e56f9ab3b71
+		summarizeBy: none
+		sourceColumn: bleed_trapped_cash_mo
+
+		annotation SummarizationSetBy = Automatic
+
+	column bleed_margin_comp_mo
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: b4638ae4-c2e9-50a3-b75a-46ce94142bff
+		summarizeBy: none
+		sourceColumn: bleed_margin_comp_mo
+
+		annotation SummarizationSetBy = Automatic
+
+	column bleed_logistics_mo
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 5bfa74b4-5df5-5b99-a534-74a7e6be0b6c
+		summarizeBy: none
+		sourceColumn: bleed_logistics_mo
+
+		annotation SummarizationSetBy = Automatic
+
+	column bleed_ltv_erosion_mo
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: c83570b1-268b-5a22-b900-e86194ad400e
+		summarizeBy: none
+		sourceColumn: bleed_ltv_erosion_mo
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_bleed_mo
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 34ddacf8-dec6-52a4-b0e9-3457eaf86e2e
+		summarizeBy: none
+		sourceColumn: total_bleed_mo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_catalog_audit = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "/fact_catalog_audit.csv"), [Delimiter=",", Columns=29, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"sku_id", Int64.Type}, {"channel_key", Int64.Type}, {"category_key", Int64.Type}, {"brand_key", Int64.Type}, {"form_key", Int64.Type}, {"product_name_clean", type text}, {"size_tier", type text}, {"price_usd_clean", type number}, {"price_inr_clean", type number}, {"price_per_unit_usd", type number}, {"size_std_clean", type number}, {"rating_clean", type number}, {"reviews_clean", type number}, {"cross_channel_count", Int64.Type}, {"cross_channel_spread_usd", type number}, {"cross_channel_spread_pct", type number}, {"is_zero_or_missing_reviews", type logical}, {"channel_url_mismatch", type logical}, {"price_corrupted_flag", type logical}, {"has_encoding_corruption", type logical}, {"is_hazmat_aerosol", type logical}, {"is_liquid_fragile", type logical}, {"is_toxic_return_sku", type logical}, {"trapped_working_capital_usd", type number}, {"bleed_trapped_cash_mo", type number}, {"bleed_margin_comp_mo", type number}, {"bleed_logistics_mo", type number}, {"bleed_ltv_erosion_mo", type number}, {"total_bleed_mo", type number}})
+			in
+				#"Changed Type"

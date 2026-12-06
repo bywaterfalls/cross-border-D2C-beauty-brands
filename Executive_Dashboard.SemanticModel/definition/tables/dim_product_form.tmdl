@@ -1,0 +1,38 @@
+table dim_product_form
+	lineageTag: d5baa6f9-53ff-503a-bed3-42be49b775f7
+
+	column form_key
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: df6c183f-cc32-5e87-9b31-49be014e71e9
+		summarizeBy: none
+		sourceColumn: form_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column form_clean
+		dataType: string
+		lineageTag: 3bb85578-946c-5286-af12-acdaa93935e8
+		summarizeBy: none
+		sourceColumn: form_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column logistics_risk_class
+		dataType: string
+		lineageTag: 549e1b16-3cde-55ef-9347-6eecd8a4180c
+		summarizeBy: none
+		sourceColumn: logistics_risk_class
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_product_form = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "/dim_product_form.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"form_key", Int64.Type}, {"form_clean", type text}, {"logistics_risk_class", type text}})
+			in
+				#"Changed Type"

@@ -1,0 +1,6 @@
+form_key,form_clean,logistics_risk_class
+1,aerosol,Hazmat / Aerosol
+2,liquid,Liquid / Fragile
+3,serum,Liquid / Fragile
+4,cream,Solid / Low-Risk
+5,stick,Solid / Low-Risk

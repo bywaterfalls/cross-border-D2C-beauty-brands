@@ -1,0 +1,38 @@
+table dim_brand
+	lineageTag: 9d0bb82e-41d8-51b9-bce5-a277ed8bc791
+
+	column brand_key
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: f13feac8-9303-5f12-9b8e-7b4a3f0c1709
+		summarizeBy: none
+		sourceColumn: brand_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand_clean
+		dataType: string
+		lineageTag: 97fc038e-9d31-5e9e-bae7-17dfa9537855
+		summarizeBy: none
+		sourceColumn: brand_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand_sku_tier
+		dataType: string
+		lineageTag: 17eadc08-b0d0-559e-b4c2-e7c9a1a8672d
+		summarizeBy: none
+		sourceColumn: brand_sku_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_brand = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "/dim_brand.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"brand_key", Int64.Type}, {"brand_clean", type text}, {"brand_sku_tier", type text}})
+			in
+				#"Changed Type"

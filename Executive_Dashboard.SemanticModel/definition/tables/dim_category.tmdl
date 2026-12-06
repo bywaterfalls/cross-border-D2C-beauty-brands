@@ -1,0 +1,46 @@
+table dim_category
+	lineageTag: 888f4def-7512-52a0-a607-a60c24c83095
+
+	column category_key
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 6ea645b8-1d28-5b3d-a3d5-317ec3a90135
+		summarizeBy: none
+		sourceColumn: category_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_clean
+		dataType: string
+		lineageTag: a854f297-92a8-583e-a57c-c3f1aaaf5211
+		summarizeBy: none
+		sourceColumn: category_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column subcategory_clean
+		dataType: string
+		lineageTag: 8e0e4177-3b43-5e89-9921-6fb265b01c3e
+		summarizeBy: none
+		sourceColumn: subcategory_clean
+
+		annotation SummarizationSetBy = Automatic
+
+	column pareto_tier
+		dataType: string
+		lineageTag: 79db6ea7-f407-5110-b2a6-a3230ae3c274
+		summarizeBy: none
+		sourceColumn: pareto_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_category = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "/dim_category.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"category_key", Int64.Type}, {"category_clean", type text}, {"subcategory_clean", type text}, {"pareto_tier", type text}})
+			in
+				#"Changed Type"

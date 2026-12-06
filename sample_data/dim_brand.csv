@@ -1,0 +1,6 @@
+brand_key,brand_clean,brand_sku_tier
+1,SynthBrand Alpha,Flagship (>=50 SKUs)
+2,SynthBrand Beta,Flagship (>=50 SKUs)
+3,SynthBrand Gamma,Mid-Tier (10-49 SKUs)
+4,SynthBrand Delta,Mid-Tier (10-49 SKUs)
+5,SynthBrand Epsilon,Long-Tail (<10 SKUs)

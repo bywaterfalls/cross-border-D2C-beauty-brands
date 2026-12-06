@@ -1,0 +1,6 @@
+expression DataFolderPath = "C:/Users/madha/OneDrive/Desktop/cross-border D2C beauty brands/powerbi_project/star_schema" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: a059d3ad-99e4-553e-8199-b75e9ffc2e40
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text

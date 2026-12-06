@@ -1,0 +1,146 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":{\"visual\":\"1.8.95\",\"report\":\"2.0.95\",\"page\":\"1.3.95\"},\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true}}",
+  "layoutOptimization": 0,
+  "pods": [],
+  "resourcePackages": [],
+  "sections": [
+    {
+      "config": "{\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#F4F5F7\"}},\"transparency\":0}}]}",
+      "displayName": "Executive Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "ReportSectionExecutiveOverview",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 16.0,
+          "y": 10.0,
+          "z": 1000.0,
+          "width": 1248.0,
+          "height": 44.0,
+          "config": "{\"name\":\"1643e8a9-3625-5982-a715-09b9839d42d6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16.0,\"y\":10.0,\"z\":1000,\"width\":1248.0,\"height\":44.0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Cross-Border D2C Beauty Analytics \\u2014 Cost of Inaction & Catalog Risk Command Center\",\"textStyle\":{\"fontFamily\":\"Segoe UI\",\"fontSize\":\"15pt\",\"fontWeight\":\"bold\",\"color\":\"#1B365D\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#F4F5F7'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 64.0,
+          "z": 2000.0,
+          "width": 190.0,
+          "height": 128.0,
+          "config": "{\"name\":\"11be0a94-087b-5640-a270-9bdc0223aa7b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16.0,\"y\":64.0,\"z\":2000,\"width\":190.0,\"height\":128.0,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_channel.country_clean\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_channel\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"country_clean\"},\"Name\":\"dim_channel.country_clean\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Market Geography'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 202.0,
+          "z": 3000.0,
+          "width": 190.0,
+          "height": 164.0,
+          "config": "{\"name\":\"9edab106-9fd9-5879-88c6-9938b4c1a75d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16.0,\"y\":202.0,\"z\":3000,\"width\":190.0,\"height\":164.0,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_channel.website_clean\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_channel\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"website_clean\"},\"Name\":\"dim_channel.website_clean\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sales Channel'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 376.0,
+          "z": 4000.0,
+          "width": 190.0,
+          "height": 182.0,
+          "config": "{\"name\":\"fae49efd-101f-55df-9591-e7975a0164b0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16.0,\"y\":376.0,\"z\":4000,\"width\":190.0,\"height\":182.0,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_category.category_clean\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_category\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"category_clean\"},\"Name\":\"dim_category.category_clean\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Product Category'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 568.0,
+          "z": 5000.0,
+          "width": 190.0,
+          "height": 138.0,
+          "config": "{\"name\":\"af9d8910-f60a-57ea-a97a-db2ec420ddcd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16.0,\"y\":568.0,\"z\":5000,\"width\":190.0,\"height\":138.0,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_product_form.logistics_risk_class\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_product_form\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"logistics_risk_class\"},\"Name\":\"dim_product_form.logistics_risk_class\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Logistics Risk Class'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 220.0,
+          "y": 64.0,
+          "z": 6000.0,
+          "width": 198.0,
+          "height": 104.0,
+          "config": "{\"name\":\"86b0a82c-99cf-574f-80a3-9fe7f8a96a51\",\"layouts\":[{\"id\":0,\"position\":{\"x\":220.0,\"y\":64.0,\"z\":6000,\"width\":198.0,\"height\":104.0,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"fact_catalog_audit.m_total_monthly_bleed_usd\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_catalog_audit\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_total_monthly_bleed_usd\"},\"Name\":\"fact_catalog_audit.m_total_monthly_bleed_usd\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C0392B'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Monthly Bleed (USD)'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4A5568'\"}}}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 431.0,
+          "y": 64.0,
+          "z": 7000.0,
+          "width": 198.0,
+          "height": 104.0,
+          "config": "{\"name\":\"16907faa-62b5-5189-a8b8-2153d3910300\",\"layouts\":[{\"id\":0,\"position\":{\"x\":431.0,\"y\":64.0,\"z\":7000,\"width\":198.0,\"height\":104.0,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"fact_catalog_audit.m_annualized_bleed_usd\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_catalog_audit\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_annualized_bleed_usd\"},\"Name\":\"fact_catalog_audit.m_annualized_bleed_usd\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C0392B'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Annualized Bleed (USD)'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4A5568'\"}}}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 642.0,
+          "y": 64.0,
+          "z": 8000.0,
+          "width": 198.0,
+          "height": 104.0,
+          "config": "{\"name\":\"fce3b30a-f081-5dd5-8af6-0703234390f4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":642.0,\"y\":64.0,\"z\":8000,\"width\":198.0,\"height\":104.0,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"fact_catalog_audit.m_trapped_working_capital_usd\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_catalog_audit\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_trapped_working_capital_usd\"},\"Name\":\"fact_catalog_audit.m_trapped_working_capital_usd\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C0392B'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Trapped Capital (USD)'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4A5568'\"}}}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 853.0,
+          "y": 64.0,
+          "z": 9000.0,
+          "width": 198.0,
+          "height": 104.0,
+          "config": "{\"name\":\"d43f0a54-76ac-528b-b3a5-f7ed87c1fdf2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":853.0,\"y\":64.0,\"z\":9000,\"width\":198.0,\"height\":104.0,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"fact_catalog_audit.m_bleed_per_sku_usd\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_catalog_audit\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_bleed_per_sku_usd\"},\"Name\":\"fact_catalog_audit.m_bleed_per_sku_usd\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4A5568'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Bleed per SKU / Mo'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4A5568'\"}}}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1064.0,
+          "y": 64.0,
+          "z": 10000.0,
+          "width": 200.0,
+          "height": 104.0,
+          "config": "{\"name\":\"7fa38f84-9443-5be3-bdde-aaf219ecd73d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1064.0,\"y\":64.0,\"z\":10000,\"width\":200.0,\"height\":104.0,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"fact_catalog_audit.m_avg_sku_rating\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_catalog_audit\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_avg_sku_rating\"},\"Name\":\"fact_catalog_audit.m_avg_sku_rating\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1B365D'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg Catalog Rating'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4A5568'\"}}}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 220.0,
+          "y": 178.0,
+          "z": 11000.0,
+          "width": 540.0,
+          "height": 305.0,
+          "config": "{\"name\":\"9ab2d9db-efbf-5b0a-a96a-22dc01156ab9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":220.0,\"y\":178.0,\"z\":11000,\"width\":540.0,\"height\":305.0,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_category.subcategory_clean\",\"active\":true}],\"Y\":[{\"queryRef\":\"fact_catalog_audit.m_total_monthly_bleed_usd\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_category\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"fact_catalog_audit\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"subcategory_clean\"},\"Name\":\"dim_category.subcategory_clean\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_total_monthly_bleed_usd\"},\"Name\":\"fact_catalog_audit.m_total_monthly_bleed_usd\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_total_monthly_bleed_usd\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C0392B'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Pareto Bleed Drivers by Subcategory (USD / Month)'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1B365D'\"}}}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 774.0,
+          "y": 178.0,
+          "z": 12000.0,
+          "width": 490.0,
+          "height": 305.0,
+          "config": "{\"name\":\"5002dff0-7d14-5950-a017-0281f1c0fe28\",\"layouts\":[{\"id\":0,\"position\":{\"x\":774.0,\"y\":178.0,\"z\":12000,\"width\":490.0,\"height\":305.0,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_channel.website_clean\",\"active\":true}],\"Y\":[{\"queryRef\":\"fact_catalog_audit.m_logistics_bleed_mo\"},{\"queryRef\":\"fact_catalog_audit.m_ltv_erosion_bleed_mo\"},{\"queryRef\":\"fact_catalog_audit.m_margin_compression_bleed_mo\"},{\"queryRef\":\"fact_catalog_audit.m_trapped_cash_bleed_mo\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_channel\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"fact_catalog_audit\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"website_clean\"},\"Name\":\"dim_channel.website_clean\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_logistics_bleed_mo\"},\"Name\":\"fact_catalog_audit.m_logistics_bleed_mo\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_ltv_erosion_bleed_mo\"},\"Name\":\"fact_catalog_audit.m_ltv_erosion_bleed_mo\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_margin_compression_bleed_mo\"},\"Name\":\"fact_catalog_audit.m_margin_compression_bleed_mo\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_trapped_cash_bleed_mo\"},\"Name\":\"fact_catalog_audit.m_trapped_cash_bleed_mo\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_logistics_bleed_mo\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"selector\":{\"metadata\":\"fact_catalog_audit.m_logistics_bleed_mo\"},\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C0392B'\"}}}}}}},{\"selector\":{\"metadata\":\"fact_catalog_audit.m_ltv_erosion_bleed_mo\"},\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1B365D'\"}}}}}}},{\"selector\":{\"metadata\":\"fact_catalog_audit.m_margin_compression_bleed_mo\"},\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4A5568'\"}}}}}}},{\"selector\":{\"metadata\":\"fact_catalog_audit.m_trapped_cash_bleed_mo\"},\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0AEC0'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Monthly Financial Bleed by Channel & Strategic Pillar'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1B365D'\"}}}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 220.0,
+          "y": 495.0,
+          "z": 13000.0,
+          "width": 540.0,
+          "height": 211.0,
+          "config": "{\"name\":\"5b7f4139-e1cc-5f86-91c5-0f43bcd81ac9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":220.0,\"y\":495.0,\"z\":13000,\"width\":540.0,\"height\":211.0,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_product_form.logistics_risk_class\",\"active\":true}],\"Y\":[{\"queryRef\":\"fact_catalog_audit.m_logistics_bleed_mo\"},{\"queryRef\":\"fact_catalog_audit.m_total_monthly_bleed_usd\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_product_form\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"fact_catalog_audit\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"logistics_risk_class\"},\"Name\":\"dim_product_form.logistics_risk_class\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_logistics_bleed_mo\"},\"Name\":\"fact_catalog_audit.m_logistics_bleed_mo\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_total_monthly_bleed_usd\"},\"Name\":\"fact_catalog_audit.m_total_monthly_bleed_usd\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"m_logistics_bleed_mo\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"selector\":{\"metadata\":\"fact_catalog_audit.m_logistics_bleed_mo\"},\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C0392B'\"}}}}}}},{\"selector\":{\"metadata\":\"fact_catalog_audit.m_total_monthly_bleed_usd\"},\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4A5568'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Logistics & Total Bleed by Physical Form Risk Class'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1B365D'\"}}}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E2E8F0'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 774.0,
+          "y": 495.0,
+          "z": 14000.0,
+          "width": 490.0,
+          "height": 211.0,
+          "config": "{\"name\":\"8916cd14-2522-5d39-89dd-139b907a56b9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":774.0,\"y\":495.0,\"z\":14000,\"width\":490.0,\"height\":211.0,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"PHASE 2 ML BLOCKED \\u2014 DATA TELEMETRY ROADMAP\",\"textStyle\":{\"fontFamily\":\"Segoe UI\",\"fontSize\":\"11pt\",\"fontWeight\":\"bold\",\"color\":\"#C0392B\"}}],\"horizontalTextAlignment\":\"left\"},{\"textRuns\":[{\"value\":\"Catalog Grade D (60.7/100) | Bleed: $56,898/mo | Trapped Capital: $152,909. Phase 2 ML & Temporal Trend are blocked (0 business date columns; missing inventory_on_hand, unit_cogs, shipping_cost_usd, parcel_weight_grams, customer_id, order_date, marketplace_fee_pct). Integrate OMS/3PL/ERP logs to unlock predictive forecasting.\",\"textStyle\":{\"fontFamily\":\"Segoe UI\",\"fontSize\":\"9.5pt\",\"color\":\"#4A5568\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFF5F5'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C0392B'\"}}}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}

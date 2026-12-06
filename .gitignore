@@ -1,0 +1,40 @@
+# ==============================================================================
+# Enterprise Power BI (.pbip + TMDL) & Python Analytics .gitignore
+# ==============================================================================
+
+# 1. Ignore large raw/generated CSV, Parquet, and Excel data dumps
+*.csv
+*.parquet
+*.xlsx
+star_schema/
+
+# 2. Allow lightweight anonymized sample data & data dictionary for demo/CI
+!sample_data/
+!sample_data/*.csv
+!sample_data/*.md
+!docs/screenshots/.gitkeep
+
+# 3. Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# 4. Power BI Desktop binary & local cache files (MUST track .pbip, .pbir, .pbism, .json, .tmdl)
+*.pbix
+*.pbit
+.pbi/
+localSettings.json
+SecurityBindings
+
+# 5. Python & Jupyter runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 6. OS & editor metadata
+.DS_Store
+Thumbs.db
+.vscode/

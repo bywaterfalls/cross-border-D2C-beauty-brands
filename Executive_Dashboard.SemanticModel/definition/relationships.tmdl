@@ -1,0 +1,15 @@
+relationship 00ad9730-b7d9-5b77-af6a-ff35da032dc3
+	fromColumn: fact_catalog_audit.channel_key
+	toColumn: dim_channel.channel_key
+
+relationship 809b7c5b-752f-5a0f-a231-9ef5d6fa694e
+	fromColumn: fact_catalog_audit.category_key
+	toColumn: dim_category.category_key
+
+relationship d9e8b05b-7134-5969-8478-5fa62a8504f7
+	fromColumn: fact_catalog_audit.brand_key
+	toColumn: dim_brand.brand_key
+
+relationship 04eef128-d482-5316-b052-d27fe6569e86
+	fromColumn: fact_catalog_audit.form_key
+	toColumn: dim_product_form.form_key
